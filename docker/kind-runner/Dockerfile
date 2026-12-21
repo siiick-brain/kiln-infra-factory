@@ -1,6 +1,6 @@
 # Local-only runner for item 16. It mounts the host Docker socket, which gives it control of the
 # host Docker daemon. Never run it in CI or on a shared host. See docs/kubernetes.md.
-FROM docker:29.9.3-cli@sha256:5a7af0dcb0e46c803efe9b45371dd21cb500e5b4453250394ac6f06d49b6e6f1
+FROM docker:29.10.2-cli@sha256:cc8dfc3346c62e18fef4a763004e6a4a09edbe23c2796b5a531bc416fea27439
 
 ARG KIND_VERSION=0.29.0
 ARG KUBECTL_VERSION=1.33.1
